@@ -1,0 +1,25 @@
+date,category,description,amount,payment_method,notes
+2026-01-02,Food,Groceries,1250.0,UPI,Weekly groceries
+2026-01-03,Transport,Bus,120.0,Cash,College commute
+2026-01-04,Education,Books,850.0,UPI,Reference book
+2026-01-05,Food,Dining,420.0,Card,Lunch
+2026-01-06,Utilities,Mobile recharge,299.0,UPI,Monthly plan
+2026-01-07,Transport,Auto,180.0,Cash,Evening travel
+2026-01-08,Health,Medicine,235.0,UPI,First aid
+2026-01-09,Food,Groceries,980.0,UPI,Vegetables and staples
+2026-01-10,Entertainment,Movie,350.0,Card,Weekend movie
+2026-01-11,Education,Stationery,210.0,Cash,Notebooks
+2026-01-12,Transport,Bus,120.0,Cash,College commute
+2026-01-13,Food,Dining,,Card,Dinner amount missing
+2026-01-14,Utilities,Electricity,760.0,UPI,Shared bill
+2026-01-15,Health,Clinic,500.0,Cash,Consultation
+2026-01-16,Education,Online course,1499.0,Card,Course fee
+2026-01-17,Food,Groceries,650.0,UPI,Top-up groceries
+2026-01-18,Transport,Train,,UPI,Fare not recorded
+2026-01-19,Entertainment,Music subscription,119.0,Card,Monthly subscription
+2026-01-20,Utilities,Water,180.0,Cash,Water bill
+2026-01-21,Health,Medicine,310.0,UPI,Prescription
+2026-01-22,Food,Dining,560.0,Card,Dinner
+2026-01-23,Education,Printing,75.0,Cash,Assignment printouts
+2026-01-24,Transport,Cab,240.0,UPI,Late commute
+2026-01-02,Food,Groceries,1250.0,UPI,Weekly groceries

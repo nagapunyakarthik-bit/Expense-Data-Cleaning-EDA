@@ -1,0 +1,15 @@
+Original records: 24
+Clean records: 21
+Removed records: 3
+
+Category-wise expense totals (INR):
+     category  total_expense  transaction_count
+         Food         3860.0                  5
+    Education         2634.0                  4
+    Utilities         1239.0                  3
+       Health         1045.0                  3
+    Transport          660.0                  4
+Entertainment          469.0                  2
+
+Saved cleaned data: /mnt/data/Expense-Data-Cleaning-EDA/clean.csv
+Saved chart: /mnt/data/Expense-Data-Cleaning-EDA/outputs/category_expenses.png

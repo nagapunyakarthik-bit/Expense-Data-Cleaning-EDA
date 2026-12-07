@@ -1,0 +1,10 @@
+test_boundary_empty_dataset (test_cases.ExpenseCleaningTests.test_boundary_empty_dataset) ... ok
+test_boundary_missing_required_column_raises_error (test_cases.ExpenseCleaningTests.test_boundary_missing_required_column_raises_error) ... ok
+test_boundary_negative_amount_is_removed (test_cases.ExpenseCleaningTests.test_boundary_negative_amount_is_removed) ... ok
+test_category_summary_totals (test_cases.ExpenseCleaningTests.test_category_summary_totals) ... ok
+test_normal_case_removes_exact_duplicate_and_missing_amount (test_cases.ExpenseCleaningTests.test_normal_case_removes_exact_duplicate_and_missing_amount) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.037s
+
+OK
