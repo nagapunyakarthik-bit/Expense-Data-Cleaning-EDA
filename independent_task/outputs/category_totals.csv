@@ -1,0 +1,4 @@
+category,total_amount,transaction_count,imputed_count
+Food,1100.0,5,0
+Travel,650.0,4,1
+Education,500.0,3,0

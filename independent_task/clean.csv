@@ -1,0 +1,13 @@
+transaction_id,date,category,description,amount,payment_method,amount_imputed
+T001,2026-02-01,Food,Groceries,250.0,UPI,False
+T002,2026-02-02,Travel,Bus fare,150.0,CASH,False
+T003,2026-02-03,Food,Snacks,250.0,CASH,False
+T004,2026-02-04,Education,Notebook,120.0,UPI,False
+T005,2026-02-05,Travel,Auto fare,200.0,CASH,False
+T006,2026-02-06,Food,Lunch,180.0,UPI,False
+T007,2026-02-07,Education,Printing,80.0,CASH,False
+T008,2026-02-08,Travel,Metro,150.0,UPI,False
+T009,2026-02-09,Food,Groceries,320.0,UPI,False
+T010,2026-02-10,Education,Course material,300.0,CARD,False
+T011,2026-02-11,Travel,Shared ride,150.0,UPI,True
+T012,2026-02-12,Food,Refreshments,100.0,CASH,False

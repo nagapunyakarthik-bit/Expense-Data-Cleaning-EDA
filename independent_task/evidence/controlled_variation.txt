@@ -1,0 +1,15 @@
+CONTROLLED VARIATION EVIDENCE
+Baseline condition:
+- Raw rows: 13
+- Duplicate transaction IDs removed: 1 (T005)
+- Clean rows: 12
+
+Changed condition:
+- Changed transaction ID T003 to T001, creating a repeated transaction ID.
+- Raw rows: 13
+- Duplicate transaction IDs removed: 2 (T001, T005)
+- Clean rows: 11
+
+Effect:
+- The modified run removes one additional row (T001 duplicate), reducing clean rows from 12 to 11.
+- This confirms duplicate detection is based on transaction_id, not on equal amount: in the baseline, T001 and T003 have the same amount but are both retained because their IDs differ.

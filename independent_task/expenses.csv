@@ -1,0 +1,14 @@
+transaction_id,date,category,description,amount,payment_method
+T001,2026-02-01,Food,Groceries,250.00,UPI
+T002,2026-02-02,Travel,Bus fare,150.00,Cash
+T003,2026-02-03,Food,Snacks,250.00,Cash
+T004,2026-02-04,Education,Notebook,120.00,UPI
+T005,2026-02-05,Travel,Auto fare,200.00,Cash
+T006,2026-02-06,Food,Lunch,180.00,UPI
+T007,2026-02-07,Education,Printing,80.00,Cash
+T008,2026-02-08,Travel,Metro,150.00,UPI
+T009,2026-02-09,Food,Groceries,320.00,UPI
+T010,2026-02-10,Education,Course material,300.00,Card
+T011,2026-02-11,Travel,Shared ride,,UPI
+T012,2026-02-12,Food,Refreshments,100.00,Cash
+T005,2026-02-05,Travel,Auto fare,200.00,Cash

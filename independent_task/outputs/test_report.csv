@@ -1,0 +1,9 @@
+case_id,input,expected_behavior,actual_behavior,result
+TC01,"Three rows: A1=100, A2=100, repeated A1=100",Remove repeated A1 only; retain A2; total ₹200,2 rows retained; sum ₹200; one duplicate ID removed,PASS
+TC02,"Travel amounts 100, blank, 200",Impute blank with category median ₹150 and flag it,A2 imputed to ₹150; amount_imputed=True,PASS
+TC03,Empty input table,Raise useful ValueError,Input table empty error raised,PASS
+TC04,Food category with all amounts missing,Raise useful ValueError; do not fabricate a total,No observed category amount error raised,PASS
+TC05,Unexpected category Housing,Raise useful ValueError,Unexpected category error raised,PASS
+TC06,Food 100 + 200; Travel 50,Food total equals ₹300,Computed Food total ₹300.00,PASS
+TC07,"Amount text '1,250.50'",Convert to numeric 1250.50,Parsed amount equals 1250.50,PASS
+TC08,Amount text 'not-recorded',Raise useful ValueError; do not silently impute,Non-numeric amount error raised,PASS

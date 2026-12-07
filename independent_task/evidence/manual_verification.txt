@@ -1,0 +1,9 @@
+MANUAL VERIFICATION
+Food valid transaction amounts: 250 + 250 + 180 + 320 + 100 = INR 1100.00
+Pandas groupby Food total: INR 1100.00
+Comparison: MATCH
+Category totals: Food INR 1100.00 + Travel INR 650.00 + Education INR 500.00 = INR 2250.00
+Raw rows: 13
+Rows after transaction-ID deduplication: 12
+Clean rows after category-median imputation: 12
+Missing raw amount values: 1

@@ -1,0 +1,18 @@
+EXPENSE ANALYSIS EXECUTION REPORT
+Input file: expenses.csv
+Original rows: 13
+Missing amounts before cleaning: 1
+Duplicate rows removed by transaction_id: 1
+Duplicate transaction IDs: T005
+Rows after deduplication: 12
+Clean rows: 12
+Imputed amounts: 1
+Imputation policy: category median; imputed values flagged and not verified accounting values
+
+CATEGORY TOTALS (INR):
+ category  total_amount  transaction_count  imputed_count
+     Food        1100.0                  5              0
+   Travel         650.0                  4              1
+Education         500.0                  3              0
+
+Observation: distinct transaction IDs with equal amounts were retained as separate expenses.

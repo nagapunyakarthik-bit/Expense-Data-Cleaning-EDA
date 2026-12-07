@@ -1,0 +1,23 @@
+Spreadsheet runtime warmup failed during python startup
+Traceback (most recent call last):
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/patches/warm_spreadsheet_runtime_on_startup.py", line 26, in warm_spreadsheet_runtime_on_startup
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py", line 785, in warm_spreadsheet_runtime
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py", line 718, in _warm_feature_flows
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py", line 509, in _warm_drawing_and_image_flows
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/generated/interface/models.py", line 32861, in bring_to_front
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/rpc/remote.py", line 764, in __call__
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/rpc/client.py", line 175, in call
+artifact_tool.rpc.client.RemoteError: Element ordering requires an owning element collection.
+test_all_missing_amounts_in_category_returns_useful_error (test_expenses.ExpenseTests.test_all_missing_amounts_in_category_returns_useful_error) ... ok
+test_empty_table_returns_useful_error (test_expenses.ExpenseTests.test_empty_table_returns_useful_error) ... ok
+test_manual_category_total (test_expenses.ExpenseTests.test_manual_category_total) ... ok
+test_missing_amount_is_category_median_and_flagged (test_expenses.ExpenseTests.test_missing_amount_is_category_median_and_flagged) ... ok
+test_non_numeric_amount_text_returns_useful_error (test_expenses.ExpenseTests.test_non_numeric_amount_text_returns_useful_error) ... ok
+test_normal_deduplicates_by_id_and_keeps_equal_amount_different_ids (test_expenses.ExpenseTests.test_normal_deduplicates_by_id_and_keeps_equal_amount_different_ids) ... ok
+test_text_amount_with_thousands_separator_is_converted (test_expenses.ExpenseTests.test_text_amount_with_thousands_separator_is_converted) ... ok
+test_unexpected_category_returns_useful_error (test_expenses.ExpenseTests.test_unexpected_category_returns_useful_error) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.053s
+
+OK
